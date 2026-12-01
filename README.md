@@ -2,7 +2,7 @@
   <img src="tablero.webp" width="100%" height="300px" alt="Portada">
 <p align="center">
   
-@@ ✈️ C# AUTOPILOT FLIGHT DECK // ARIEL HERRERA @@
+@@ ✈️ WriteLine( AUTOPILOT FLIGHT DECK // ARIEL HERRERA @@
 + [🕹] AUTOPILOT: ENGAGED  |  MODE: CRUISE
 ! [🛰] ALTITUDE: 35,000 FT  |  SPEED: 460 KTS
 - [WARN] TURBULENCE: NONE  |  FUEL: 94%
