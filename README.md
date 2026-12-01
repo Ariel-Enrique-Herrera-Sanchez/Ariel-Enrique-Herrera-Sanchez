@@ -1,5 +1,6 @@
 <p alingn="center">
   <img src="tablero.webp" width="100%" alt="Portada">
+  <img src="Gif programando.gif" width="100%" alt="Portada">
 </p>
 ## Construyendo proyectos de desarrollo y  programacion desde 0👋
 
