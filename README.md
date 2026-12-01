@@ -1,7 +1,7 @@
 <p alingn="center">
   <img src="tablero.webp" width="100%" alt="Portada">
 </p>
-## Hi there 👋
+## Construyendo proyectos de desarrollo y  programacion desde 0👋
 
 <!--
 **Ariel-Enrique-Herrera-Sanchez/Ariel-Enrique-Herrera-Sanchez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
