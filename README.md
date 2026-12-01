@@ -8,10 +8,36 @@
   
 </p>
 ## Construyendo proyectos de desarrollo y  programacion desde 0👋
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:2563eb&height=200&section=header&text=Ariel%20Herrera&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38DAW%20Student%20%E2%9C%88%EF%B8%8F&descAlignY=58&descSize=18" width="100%" />
-</p>
+// =============================================================
+// AUTOPILOT SYSTEM // FLIGHT ID: AF-Ariel-DAW
+// =============================================================
+// Status: <span style="color: #facc15;">ENGAGED</span> | Target Alt: 35000 ft | Next Wpt: LIML
+// =============================================================
 
+public class AutopilotControl
+{
+    const string PilotName = "Ariel Herrera";
+    const int MaxCruiseAltitude = 35000;
+    public int CurrentAltitude { get; set; } = 1200;
+    public int CurrentSpeedKts { get; set; } = 210;
+    public bool IsAutopilotActive { get; set; } = true;
+    public string CurrentPhase { get; set; } = "CLIMB";
+
+    public void UpdateFlightStatus()
+    {
+        if (IsAutopilotActive && CurrentAltitude < MaxCruiseAltitude)
+        {
+            Console.WriteLine($"SYSTEM: Increasing Alt to {MaxCruiseAltitude} ft.");
+            // Lógica de ascenso simulada...
+        }
+        else if (CurrentAltitude >= MaxCruiseAltitude)
+        {
+            Console.WriteLine($"STATUS: <span style="color: #4ade80;">CRUISE ACHIEVED</span>. Holding {MaxCruiseAltitude} ft.");
+            CurrentPhase = "CRUISE";
+        }
+    }
+}
+// ✈️ Destino: Full Stack Web Dev @ DAW studies.
 <!--
 **Ariel-Enrique-Herrera-Sanchez/Ariel-Enrique-Herrera-Sanchez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
