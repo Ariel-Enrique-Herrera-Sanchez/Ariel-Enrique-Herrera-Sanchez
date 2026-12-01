@@ -1,5 +1,5 @@
 <p alingn="center">
-  <img src="tablero.webp" width="80%" height="250px" alt="Portada">
+  <img src="tablero.webp" width="100%" height="280px" alt="Portada">
   
   
   
