@@ -1,28 +1,38 @@
+<--IMAGEN PORTADA-->
 <p alingn="center">
   <img src="tablero.webp" width="100%" height="300px" alt="Portada">
 <p align="center">
-  
+ 
+  <--==================-->
 @@ ✈️ WriteLine( AUTOPILOT FLIGHT DECK // ARIEL HERRERA @@
 + [🕹] AUTOPILOT: ENGAGED  |  MODE: CRUISE
 ! [🛰] ALTITUDE: 35,000 FT  |  SPEED: 460 KTS
 - [WARN] TURBULENCE: NONE  |  FUEL: 94%
 # DESTINATION: FULL-STACK WEB DEVELOPER (DAW)  
   
+  # ¡Hola! Soy Ariel 👋
+
+💻 Apasionado por la tecnología desde niño.
+
+---
+
+### 🚀 Sobre mí
+* 🔭 **Actualmente trabajo en:** OHL INGESAN
+* 🌱 **Actualmente estoy aprendiendo:** Desarrollo Web (Web Development)
+
+---
+
+### 🛠️ Tecnologías y Herramientas
+* 🟣 **Lenguajes:** C#
+* 💻 **IDEs / Herramientas:** JetBrains Rider
+
+---
+
+### 📬 Contáctame en
+* 📧 **Email:** [tu-correo@ejemplo.com](aarielherreraa81@gmail.com)
+* 🐙 **GitHub:** [@tu-usuario]()
   
+
+<--Imagen-->
   
-
-<!--
-**Ariel-Enrique-Herrera-Sanchez/Ariel-Enrique-Herrera-Sanchez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 <img src="img.gif" width="100%" alt="Portada">
