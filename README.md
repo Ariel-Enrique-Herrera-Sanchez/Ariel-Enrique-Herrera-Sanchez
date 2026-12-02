@@ -29,8 +29,8 @@
 ---
 
 ### 📬 Contáctame en
-* 📧 **Email:** [tu-correo@ejemplo.com](aarielherreraa81@gmail.com)
-* 🐙 **GitHub:** [@tu-usuario]()
+* 📧 **Email:** [aarielherreraa81@gmail.com]
+* 🐙 **GitHub:** [https://github.com/Ariel-Enrique-Herrera-Sanchez/Ariel-Enrique-Herrera-Sanchez.git]
   
 
 <--Imagen-->
