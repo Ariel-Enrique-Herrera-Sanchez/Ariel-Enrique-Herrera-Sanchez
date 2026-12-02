@@ -1,10 +1,10 @@
-<--IMAGEN PORTADA-->
+<!--Imagen Portada-->
 <p alingn="center">
   <img src="tablero.webp" width="100%" height="300px" alt="Portada">
 <p align="center">
  
-  <--==================-->
-@@ ✈️ WriteLine( AUTOPILOT FLIGHT DECK // ARIEL HERRERA @@
+  
+@@ ✈️ WriteLine( // ARIEL HERRERA @@
 + [🕹] AUTOPILOT: ENGAGED  |  MODE: CRUISE
 ! [🛰] ALTITUDE: 35,000 FT  |  SPEED: 460 KTS
 - [WARN] TURBULENCE: NONE  |  FUEL: 94%
@@ -26,13 +26,13 @@
 * 🟣 **Lenguajes:** C#
 * 💻 **IDEs / Herramientas:** JetBrains Rider
 
----
+
 
 ### 📬 Contáctame en
 * 📧 **Email:** [aarielherreraa81@gmail.com]
 * 🐙 **GitHub:** [https://github.com/Ariel-Enrique-Herrera-Sanchez/Ariel-Enrique-Herrera-Sanchez.git]
   
 
-<--Imagen-->
+<!--Imagen-->
   
 <img src="img.gif" width="100%" alt="Portada">
